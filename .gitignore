@@ -48,3 +48,7 @@ crashlytics-build.properties
 
 # Đồ lưu trữ, sao lưu cá nhân
 /_LuuTru/
+
+# Ban sao luu scene Unity tu tao khi bi tat dot ngot
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta

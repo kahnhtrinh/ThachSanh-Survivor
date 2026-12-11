@@ -6,6 +6,10 @@ tiến hoá vũ khí và hạ boss cuối màn.
 
 > Làm bằng **Unity 6.3 LTS (C#)**, chạy trên **Android**, màn hình dọc.
 
+**🎬 Video demo:** https://youtu.be/B82wr74YAZU
+
+**📱 Tải game (APK cho Android):** xem mục [Releases](https://github.com/kahnhtrinh/ThachSanh-Survivor/releases). Tải file `.apk` về điện thoại, mở ra và cho phép *Cài ứng dụng không rõ nguồn*.
+
 ## Tính năng chính
 
 - **2 màn chơi, map vẽ tay:** Rừng Đa Cổ Thụ (boss Chằn Tinh) và Hang Đại Bàng (boss Đại Bàng Tinh).
